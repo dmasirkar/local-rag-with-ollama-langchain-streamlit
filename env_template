@@ -1,0 +1,21 @@
+# Database Configuration
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=rag_db
+DB_USER=postgres
+DB_PASSWORD=postgres
+
+# Ollama Configuration
+OLLAMA_BASE_URL=http://localhost:11434
+OLLAMA_MODEL=llama2
+OLLAMA_EMBEDDING_MODEL=nomic-embed-text
+
+# Search Configuration (optional)
+TAVILY_API_KEY=your_tavily_api_key_here
+MAX_SEARCH_RESULTS=5
+
+# RAG Configuration
+CHUNK_SIZE=1000
+CHUNK_OVERLAP=200
+SIMILARITY_THRESHOLD=0.7
+MAX_RELEVANT_DOCS=5
