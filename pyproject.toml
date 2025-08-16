@@ -2,7 +2,7 @@
 name = "local-rag-ollama"
 version = "0.1.0"
 description = "Local RAG application using LangChain, Ollama, and Streamlit"
-authors = ["Dasharath Masirkar dmasirka@gmail.com"]
+authors = ["Dasharath Masirkar 13250506+dmasirkar@users.noreply.github.com"]
 readme = "README.md"
 packages = [
     {include = "src"}
