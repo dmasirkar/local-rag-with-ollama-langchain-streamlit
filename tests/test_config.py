@@ -82,20 +82,20 @@ class TestSearchConfig:
     def test_default_values(self) -> None:
         """Test default configuration values."""
         config = SearchConfig()
-        assert config.tavily_api_key == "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"
+        assert config.tavily_api_key == "<Use your tavily_api_key here>"
         assert config.max_search_results == 5
 
     @patch.dict(
         os.environ,
         {
-            "TAVILY_API_KEY": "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",
+            "TAVILY_API_KEY": "<Use your tavily_api_key here>",
             "MAX_SEARCH_RESULTS": "5",
         },
     )
     def test_environment_variables(self) -> None:
         """Test configuration from environment variables."""
         config = SearchConfig()
-        assert config.tavily_api_key == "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"
+        assert config.tavily_api_key == "<Use your tavily_api_key here>"
         assert config.max_search_results == 5
 
 
